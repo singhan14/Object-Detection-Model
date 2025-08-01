@@ -1,4 +1,4 @@
-# Object Detection Model
+# Webcam Object Detection Model
 
 A simple object detection system using YOLO for detecting objects in images and videos.
 
